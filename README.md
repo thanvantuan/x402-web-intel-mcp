@@ -1,5 +1,7 @@
 # x402 Web Intel & SEO MCP Server
 
+[![Listed on PaidMCP](https://paidmcp.dev/badge/x402-web-intel.svg)](https://paidmcp.dev/mcp/x402-web-intel)
+
 Pay-per-call **Streamable HTTP MCP server** powered by **x402 v2** (USDC on Base Mainnet `eip155:8453`). No signup, no API keys, no subscriptions — agents pay only per tool invocation starting at **`$0.002 USDC`**, and all new tools use **settle-after-success** (upstream errors never charge the caller).
 
 - **MCP Endpoint:** `https://radar-day-gia.radardaygia.workers.dev/paid/mcp`
